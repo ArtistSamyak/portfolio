@@ -10,32 +10,26 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://artistsamyak.github.io/portfolio/">
     <meta property="og:image" content="https://artistsamyak.github.io/portfolio/assets/avatar.jpg">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><defs><linearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22><stop offset=%220%22 stop-color=%22%230a84ff%22/><stop offset=%221%22 stop-color=%22%23bf5af2%22/></linearGradient></defs><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22url(%23g)%22/><text x=%2250%22 y=%2268%22 font-family=%22Arial,sans-serif%22 font-weight=%22bold%22 font-size=%2252%22 fill=%22white%22 text-anchor=%22middle%22>SP</text></svg>">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%231d1d1f%22/><text x=%2250%22 y=%2268%22 font-family=%22-apple-system,Helvetica,Arial,sans-serif%22 font-weight=%22600%22 font-size=%2248%22 fill=%22white%22 text-anchor=%22middle%22>SP</text></svg>">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <div class="progress-bar" aria-hidden="true"></div>
-    <div class="bg-orbs" aria-hidden="true">
-        <div class="orb orb-1"></div>
-        <div class="orb orb-2"></div>
-        <div class="orb orb-3"></div>
-    </div>
-    <div class="bg-grid" aria-hidden="true"></div>
 
-    <header class="navbar">
-        <div class="nav-inner">
-            <a href="#top" class="logo" aria-label="Home"><span class="logo-mark">SP</span><span class="logo-dot">.</span></a>
-            <nav class="nav-links" aria-label="Primary">
+    <header class="globalnav">
+        <div class="globalnav-inner">
+            <a href="#top" class="globalnav-logo" aria-label="Home">
+                <svg viewBox="0 0 384 512" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+                <span>Samyak Pawar</span>
+            </a>
+            <nav class="globalnav-links" aria-label="Primary">
                 <a href="#experience">Experience</a>
                 <a href="#apps">Apps</a>
                 <a href="#opensource">Open Source</a>
+                <a href="#about">About</a>
                 <a href="#skills">Skills</a>
                 <a href="#contact">Contact</a>
             </nav>
-            <a href="https://topmate.io/samyak_pawar" target="_blank" rel="noopener" class="btn btn-small magnetic">Book a Call</a>
+            <a href="https://topmate.io/samyak_pawar" target="_blank" rel="noopener" class="btn btn-nav">Book a Call</a>
             <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
                 <span></span><span></span>
             </button>
@@ -45,145 +39,109 @@
     <main id="top">
         <!-- ============ HERO ============ -->
         <section class="hero">
-            <div class="container">
-                <div class="hero-badge" data-hero="badge">
-                    <span class="badge-dot"></span>
-                    Apple Swift Student Challenge Winner &middot; 2021
-                </div>
-                <h1 class="hero-title" aria-label="Samyak Pawar">
-                    <span class="split-line" data-hero="line1">Samyak</span>
-                    <span class="split-line accent-text" data-hero="line2">Pawar</span>
-                </h1>
-                <p class="hero-role" data-hero="role">
-                    Senior iOS Engineer building
-                    <span class="rotator">
-                        <span class="rotator-word is-active">scalable</span>
-                        <span class="rotator-word">delightful</span>
-                        <span class="rotator-word">high&#8209;performance</span>
-                        <span class="rotator-word">beautiful</span>
-                    </span>
-                    consumer experiences.
-                </p>
-                <p class="hero-desc" data-hero="desc">
-                    SDE II at <strong>Amazon Music</strong> — a streaming platform serving 80M+ listeners.
-                    Previously shipping sportsbook apps across Europe at <strong>Kambi</strong> and crew tools
-                    used by 600K+ pilots at <strong>CAE</strong>. Five of my own apps live on the App&nbsp;Store.
-                </p>
-                <div class="hero-actions" data-hero="actions">
-                    <a href="#apps" class="btn btn-primary magnetic">See My Apps</a>
-                    <a href="https://apps.apple.com/us/developer/samyak-pawar/id1782872044" target="_blank" rel="noopener" class="btn btn-ghost magnetic"><svg class="apple-logo" viewBox="0 0 384 512" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg> App Store Profile</a>
-                </div>
-                <div class="hero-meta" data-hero="meta">
-                    <a href="mailto:samyakpw@protonmail.com">samyakpw@protonmail.com</a>
-                    <span class="sep">/</span>
-                    <span>Bengaluru, India</span>
-                </div>
+            <p class="hero-eyebrow" data-hero="eyebrow">Apple Swift Student Challenge Winner &rsquo;21</p>
+            <h1 class="hero-title" data-hero="title">Samyak Pawar</h1>
+            <p class="hero-sub" data-hero="sub">
+                Senior iOS Engineer building
+                <span class="rotator">
+                    <span class="rotator-word is-active">scalable</span>
+                    <span class="rotator-word">delightful</span>
+                    <span class="rotator-word">high&#8209;performance</span>
+                    <span class="rotator-word">beautiful</span>
+                </span>
+                consumer experiences.
+            </p>
+            <div class="hero-links" data-hero="links">
+                <a href="#apps" class="btn btn-primary">See my apps</a>
+                <a href="https://apps.apple.com/us/developer/samyak-pawar/id1782872044" target="_blank" rel="noopener" class="link-more">App Store profile <span class="chevron">&rsaquo;</span></a>
             </div>
-            <div class="scroll-cue" data-hero="cue" aria-hidden="true">
-                <span></span>
-            </div>
+            <p class="hero-note" data-hero="note">
+                SDE II at Amazon Music — serving 80M+ listeners. Previously Kambi (Copenhagen) and CAE.
+                Five apps of my own on the App&nbsp;Store.
+            </p>
         </section>
 
         <!-- ============ STATS ============ -->
-        <section class="stats reveal-group">
+        <section class="stats-strip">
             <div class="container stats-grid">
-                <div class="stat">
+                <div class="stat reveal">
                     <div class="stat-value"><span class="counter" data-target="80">0</span>M+</div>
                     <div class="stat-label">users on Amazon Music</div>
                 </div>
-                <div class="stat">
+                <div class="stat reveal">
                     <div class="stat-value"><span class="counter" data-target="5">0</span></div>
                     <div class="stat-label">apps live on the App Store</div>
                 </div>
-                <div class="stat">
+                <div class="stat reveal">
                     <div class="stat-value"><span class="counter" data-target="25">0</span>+</div>
                     <div class="stat-label">sportsbook apps modularized</div>
                 </div>
-                <div class="stat">
+                <div class="stat reveal">
                     <div class="stat-value"><span class="counter" data-target="600">0</span>K+</div>
                     <div class="stat-label">flight crew served at CAE</div>
                 </div>
             </div>
         </section>
 
-        <!-- ============ MARQUEE ============ -->
-        <div class="marquee" aria-hidden="true">
-            <div class="marquee-track">
-                <span>SwiftUI</span><span>&#10022;</span><span>UIKit</span><span>&#10022;</span><span>Swift Concurrency</span><span>&#10022;</span><span>AVFoundation</span><span>&#10022;</span><span>Combine</span><span>&#10022;</span><span>CoreData</span><span>&#10022;</span><span>SwiftData</span><span>&#10022;</span><span>CoreML</span><span>&#10022;</span><span>ARKit</span><span>&#10022;</span><span>Metal</span><span>&#10022;</span><span>Apple Foundation Models</span><span>&#10022;</span><span>Fastlane</span><span>&#10022;</span><span>Clean Architecture</span><span>&#10022;</span>
-                <span>SwiftUI</span><span>&#10022;</span><span>UIKit</span><span>&#10022;</span><span>Swift Concurrency</span><span>&#10022;</span><span>AVFoundation</span><span>&#10022;</span><span>Combine</span><span>&#10022;</span><span>CoreData</span><span>&#10022;</span><span>SwiftData</span><span>&#10022;</span><span>CoreML</span><span>&#10022;</span><span>ARKit</span><span>&#10022;</span><span>Metal</span><span>&#10022;</span><span>Apple Foundation Models</span><span>&#10022;</span><span>Fastlane</span><span>&#10022;</span><span>Clean Architecture</span><span>&#10022;</span>
-            </div>
-        </div>
-
         <!-- ============ EXPERIENCE ============ -->
-        <section id="experience" class="section">
+        <section id="experience" class="section section-gray">
             <div class="container">
-                <p class="section-eyebrow reveal">Career</p>
-                <h2 class="section-title reveal">Experience</h2>
+                <h2 class="section-title reveal">Experience that ships.</h2>
+                <p class="section-sub reveal">Architecture, performance, and end-to-end delivery at global scale.</p>
 
-                <div class="timeline">
-                    <div class="timeline-line" aria-hidden="true"></div>
-
-                    <article class="timeline-item reveal">
-                        <div class="timeline-dot" aria-hidden="true"></div>
-                        <div class="card exp-card">
-                            <header class="exp-head">
-                                <div>
-                                    <h3>Amazon <span class="exp-team">&middot; Amazon Music</span></h3>
-                                    <p class="exp-role">Software Development Engineer II</p>
-                                </div>
-                                <p class="exp-date">Apr 2024 — Present &middot; Bengaluru</p>
-                            </header>
-                            <p class="exp-context">Music streaming platform with 80M+ users.</p>
-                            <ul class="exp-list">
-                                <li>Owned offline download reliability — resilient transfers &amp; reconciliation with URLSession + CoreData, cutting sync defects at scale by <em>12%</em>.</li>
-                                <li>Improved the streaming &amp; playback stack with AVFoundation: adaptive bitrate, gapless playback, and time&#8209;to&#8209;play lowered by up to <em>0.3s</em>.</li>
-                                <li>Delivered voice &amp; AI discovery experiences — client flows, secure integrations, and engagement telemetry.</li>
-                                <li>Drove adoption of Swift Concurrency, eliminated main&#8209;thread work, and resolved memory issues using production data.</li>
-                                <li>Shipped end&#8209;to&#8209;end with AWS&#8209;backed services, feature flags, experiments, and CI/CD.</li>
-                            </ul>
-                            <div class="tags"><span>AVFoundation</span><span>Swift Concurrency</span><span>CoreData</span><span>AWS</span></div>
-                        </div>
+                <div class="exp-list-wrap">
+                    <article class="tile exp-tile reveal">
+                        <header class="exp-head">
+                            <div>
+                                <h3>Amazon <span class="exp-team">Amazon Music</span></h3>
+                                <p class="exp-role">Software Development Engineer II</p>
+                            </div>
+                            <p class="exp-date">Apr 2024 — Present &middot; Bengaluru</p>
+                        </header>
+                        <p class="exp-context">Music streaming platform with 80M+ users.</p>
+                        <ul class="exp-points">
+                            <li>Owned offline download reliability — resilient transfers &amp; reconciliation with URLSession + CoreData, cutting sync defects at scale by <em>12%</em>.</li>
+                            <li>Improved the streaming &amp; playback stack with AVFoundation: adaptive bitrate, gapless playback, and time&#8209;to&#8209;play lowered by up to <em>0.3s</em>.</li>
+                            <li>Delivered voice &amp; AI discovery experiences — client flows, secure integrations, and engagement telemetry.</li>
+                            <li>Drove adoption of Swift Concurrency, eliminated main&#8209;thread work, and resolved memory issues using production data.</li>
+                            <li>Shipped end&#8209;to&#8209;end with AWS&#8209;backed services, feature flags, experiments, and CI/CD.</li>
+                        </ul>
+                        <div class="chips"><span>AVFoundation</span><span>Swift Concurrency</span><span>CoreData</span><span>AWS</span></div>
                     </article>
 
-                    <article class="timeline-item reveal">
-                        <div class="timeline-dot" aria-hidden="true"></div>
-                        <div class="card exp-card">
-                            <header class="exp-head">
-                                <div>
-                                    <h3>Kambi</h3>
-                                    <p class="exp-role">iOS Developer</p>
-                                </div>
-                                <p class="exp-date">Oct 2022 — Apr 2024 &middot; Copenhagen</p>
-                            </header>
-                            <p class="exp-context">European sports betting platform powering 20+ operators globally.</p>
-                            <ul class="exp-list">
-                                <li>Helped lead modularization of <em>25+ sportsbook apps</em> with Swift Package Manager and Clean Architecture (MVVM + TDD).</li>
-                                <li>Integrated payment SDKs (Apple Pay, Trustly) and built anti&#8209;tampering &amp; jailbreak detection for EU compliance.</li>
-                                <li>Owned CI/CD via Fastlane + GitLab, reducing build time by <em>20%</em>.</li>
-                                <li>Mentored new hires, ran technical interviews and code reviews.</li>
-                            </ul>
-                            <div class="tags"><span>SPM</span><span>Apple Pay</span><span>TDD</span><span>Fastlane</span></div>
-                        </div>
+                    <article class="tile exp-tile reveal">
+                        <header class="exp-head">
+                            <div>
+                                <h3>Kambi</h3>
+                                <p class="exp-role">iOS Developer</p>
+                            </div>
+                            <p class="exp-date">Oct 2022 — Apr 2024 &middot; Copenhagen</p>
+                        </header>
+                        <p class="exp-context">European sports betting platform powering 20+ operators globally.</p>
+                        <ul class="exp-points">
+                            <li>Helped lead modularization of <em>25+ sportsbook apps</em> with Swift Package Manager and Clean Architecture (MVVM + TDD).</li>
+                            <li>Integrated payment SDKs (Apple Pay, Trustly) and built anti&#8209;tampering &amp; jailbreak detection for EU compliance.</li>
+                            <li>Owned CI/CD via Fastlane + GitLab, reducing build time by <em>20%</em>.</li>
+                            <li>Mentored new hires, ran technical interviews and code reviews.</li>
+                        </ul>
+                        <div class="chips"><span>SPM</span><span>Apple Pay</span><span>TDD</span><span>Fastlane</span></div>
                     </article>
 
-                    <article class="timeline-item reveal">
-                        <div class="timeline-dot" aria-hidden="true"></div>
-                        <div class="card exp-card">
-                            <header class="exp-head">
-                                <div>
-                                    <h3>CAE <span class="exp-team">&middot; Roster Buster</span></h3>
-                                    <p class="exp-role">Full-Stack Developer I (iOS)</p>
-                                </div>
-                                <p class="exp-date">Jun 2021 — Oct 2022 &middot; Pune</p>
-                            </header>
-                            <p class="exp-context">Roster Buster is used by 600K+ pilots and crew members.</p>
-                            <ul class="exp-list">
-                                <li>Enhanced roster parsing for <em>30+ airlines</em> using PDFKit + Regex — better accuracy, faster parsing.</li>
-                                <li>Built real&#8209;time crew chat with WebSocket + Combine.</li>
-                                <li>Migrated a hybrid UIKit codebase to SwiftUI, raising unit&#8209;test coverage.</li>
-                            </ul>
-                            <div class="tags"><span>PDFKit</span><span>WebSocket</span><span>Combine</span><span>SwiftUI</span></div>
-                        </div>
+                    <article class="tile exp-tile reveal">
+                        <header class="exp-head">
+                            <div>
+                                <h3>CAE <span class="exp-team">Roster Buster</span></h3>
+                                <p class="exp-role">Full-Stack Developer I (iOS)</p>
+                            </div>
+                            <p class="exp-date">Jun 2021 — Oct 2022 &middot; Pune</p>
+                        </header>
+                        <p class="exp-context">Roster Buster is used by 600K+ pilots and crew members.</p>
+                        <ul class="exp-points">
+                            <li>Enhanced roster parsing for <em>30+ airlines</em> using PDFKit + Regex — better accuracy, faster parsing.</li>
+                            <li>Built real&#8209;time crew chat with WebSocket + Combine.</li>
+                            <li>Migrated a hybrid UIKit codebase to SwiftUI, raising unit&#8209;test coverage.</li>
+                        </ul>
+                        <div class="chips"><span>PDFKit</span><span>WebSocket</span><span>Combine</span><span>SwiftUI</span></div>
                     </article>
                 </div>
             </div>
@@ -192,142 +150,102 @@
         <!-- ============ APPS ============ -->
         <section id="apps" class="section">
             <div class="container">
-                <p class="section-eyebrow reveal">Indie work</p>
-                <h2 class="section-title reveal">Apps on the App&nbsp;Store</h2>
-                <p class="section-desc reveal">Designed, engineered, and shipped solo — from first line of Swift to App Store release.</p>
+                <h2 class="section-title reveal">Apps on the App&nbsp;Store.</h2>
+                <p class="section-sub reveal">Designed, engineered, and shipped solo — from first line of Swift to release.</p>
 
-                <div class="app-rows">
-                    <!-- BibleChat -->
-                    <article class="app-row reveal">
-                        <div class="app-shot" data-tilt>
-                            <img src="assets/apps/biblechat-1.jpg" alt="BibleChat app screenshot" loading="lazy">
+                <!-- Featured: BibleChat (dark tile) -->
+                <article class="tile tile-dark tile-featured reveal">
+                    <div class="tile-featured-text">
+                        <img class="app-icon" src="assets/apps/biblechat-icon.jpg" alt="" loading="lazy">
+                        <h3>BibleChat</h3>
+                        <p class="tile-tagline">#1 AI Guide. Fully offline.</p>
+                        <p class="tile-desc">An intelligent spiritual companion powered by on&#8209;device
+                        <span class="ai-gradient">Apple&nbsp;Intelligence</span> — thoughtful answers, reflections,
+                        and verse references. Privacy&#8209;first by design.</p>
+                        <div class="tile-links">
+                            <a href="https://apps.apple.com/us/app/biblechat-1-ai-guide/id6754158708" target="_blank" rel="noopener" class="link-more">View on App Store <span class="chevron">&rsaquo;</span></a>
                         </div>
-                        <div class="app-info">
-                            <div class="app-title-row">
-                                <img class="app-icon" src="assets/apps/biblechat-icon.jpg" alt="" loading="lazy">
-                                <div>
-                                    <h3>BibleChat</h3>
-                                    <p class="app-sub">#1 AI Guide &middot; Reference</p>
-                                </div>
-                            </div>
-                            <p class="app-desc">Chat with the Bible — fully offline. An intelligent spiritual companion powered by on&#8209;device <strong>Apple Intelligence</strong>, with thoughtful answers, reflections, and verse references. Privacy&#8209;first by design.</p>
-                            <div class="tags"><span>Apple Foundation Models</span><span>SwiftUI</span><span>On-device AI</span></div>
-                            <a class="app-link magnetic" href="https://apps.apple.com/us/app/biblechat-1-ai-guide/id6754158708" target="_blank" rel="noopener">View on App Store <span class="arrow">&rarr;</span></a>
-                        </div>
+                        <div class="chips chips-dark"><span>Apple Foundation Models</span><span>SwiftUI</span><span>On-device AI</span></div>
+                    </div>
+                    <div class="tile-featured-media">
+                        <img src="assets/apps/biblechat-1.jpg" alt="BibleChat app screenshot" loading="lazy">
+                    </div>
+                </article>
+
+                <!-- Grid of 4 -->
+                <div class="tile-grid">
+                    <article class="tile app-tile reveal">
+                        <img class="app-icon" src="assets/apps/amoura-icon.jpg" alt="" loading="lazy">
+                        <h3>Amoura</h3>
+                        <p class="tile-tagline">The Home of ASMR.</p>
+                        <p class="tile-desc">5000+ immersive audios from 100+ artists, with buttery streaming, background audio, and offline playback.</p>
+                        <a href="https://apps.apple.com/us/app/amoura-the-home-of-asmr/id6738912445" target="_blank" rel="noopener" class="link-more">View on App Store <span class="chevron">&rsaquo;</span></a>
+                        <div class="app-tile-media"><img src="assets/apps/amoura-1.jpg" alt="Amoura app screenshot" loading="lazy"></div>
                     </article>
 
-                    <!-- Amoura -->
-                    <article class="app-row app-row-flip reveal">
-                        <div class="app-shot" data-tilt>
-                            <img src="assets/apps/amoura-1.jpg" alt="Amoura app screenshot" loading="lazy">
-                        </div>
-                        <div class="app-info">
-                            <div class="app-title-row">
-                                <img class="app-icon" src="assets/apps/amoura-icon.jpg" alt="" loading="lazy">
-                                <div>
-                                    <h3>Amoura</h3>
-                                    <p class="app-sub">The Home of ASMR &middot; Entertainment</p>
-                                </div>
-                            </div>
-                            <p class="app-desc">A premium library of <strong>5000+ immersive ASMR audios</strong> from 100+ artists — calming audio journeys engineered with a buttery&#8209;smooth streaming player, background audio, and offline playback.</p>
-                            <div class="tags"><span>AVFoundation</span><span>Streaming</span><span>StoreKit 2</span></div>
-                            <a class="app-link magnetic" href="https://apps.apple.com/us/app/amoura-the-home-of-asmr/id6738912445" target="_blank" rel="noopener">View on App Store <span class="arrow">&rarr;</span></a>
-                        </div>
+                    <article class="tile app-tile reveal">
+                        <img class="app-icon" src="assets/apps/gitaverse-icon.jpg" alt="" loading="lazy">
+                        <h3>GitaVerse</h3>
+                        <p class="tile-tagline">AI Chat &amp; Wisdom.</p>
+                        <p class="tile-desc">The Bhagavad Gita, brought to life — conversational AI guidance with exact verse references.</p>
+                        <a href="https://apps.apple.com/us/app/gitaverse-ai-chat-wisdom/id6749180907" target="_blank" rel="noopener" class="link-more">View on App Store <span class="chevron">&rsaquo;</span></a>
+                        <div class="app-tile-media"><img src="assets/apps/gitaverse-1.jpg" alt="GitaVerse app screenshot" loading="lazy"></div>
                     </article>
 
-                    <!-- GitaVerse -->
-                    <article class="app-row reveal">
-                        <div class="app-shot" data-tilt>
-                            <img src="assets/apps/gitaverse-1.jpg" alt="GitaVerse app screenshot" loading="lazy">
-                        </div>
-                        <div class="app-info">
-                            <div class="app-title-row">
-                                <img class="app-icon" src="assets/apps/gitaverse-icon.jpg" alt="" loading="lazy">
-                                <div>
-                                    <h3>GitaVerse</h3>
-                                    <p class="app-sub">AI Chat &amp; Wisdom &middot; Reference</p>
-                                </div>
-                            </div>
-                            <p class="app-desc">The timeless teachings of the Bhagavad Gita, brought to life. Conversational AI guidance with exact verse references, chapter&#8209;by&#8209;chapter browsing, and a serene reading experience.</p>
-                            <div class="tags"><span>Conversational AI</span><span>SwiftUI</span><span>Localization</span></div>
-                            <a class="app-link magnetic" href="https://apps.apple.com/us/app/gitaverse-ai-chat-wisdom/id6749180907" target="_blank" rel="noopener">View on App Store <span class="arrow">&rarr;</span></a>
-                        </div>
+                    <article class="tile app-tile reveal">
+                        <img class="app-icon" src="assets/apps/tictacflo-icon.jpg" alt="" loading="lazy">
+                        <h3>TicTacFlo</h3>
+                        <p class="tile-tagline">Infinite XO. Adaptive AI.</p>
+                        <p class="tile-desc">The classic board, reimagined — your oldest mark vanishes, so there are no stalemates. Ever.</p>
+                        <a href="https://apps.apple.com/us/app/tictacflo-giiker-tic-tac-toe/id6751566922" target="_blank" rel="noopener" class="link-more">View on App Store <span class="chevron">&rsaquo;</span></a>
+                        <div class="app-tile-media"><img src="assets/apps/tictacflo-1.jpg" alt="TicTacFlo app screenshot" loading="lazy"></div>
                     </article>
 
-                    <!-- TicTacFlo -->
-                    <article class="app-row app-row-flip reveal">
-                        <div class="app-shot" data-tilt>
-                            <img src="assets/apps/tictacflo-1.jpg" alt="TicTacFlo app screenshot" loading="lazy">
-                        </div>
-                        <div class="app-info">
-                            <div class="app-title-row">
-                                <img class="app-icon" src="assets/apps/tictacflo-icon.jpg" alt="" loading="lazy">
-                                <div>
-                                    <h3>TicTacFlo</h3>
-                                    <p class="app-sub">Infinite XO with Adaptive AI &middot; Games</p>
-                                </div>
-                            </div>
-                            <p class="app-desc">The classic 3&times;3 board, reimagined. In <strong>Infinite mode</strong> your oldest mark vanishes as you place your 4th — no stalemates, ever. Features an adaptive AI that tunes itself to how you play.</p>
-                            <div class="tags"><span>Game Logic</span><span>Adaptive AI</span><span>Haptics</span></div>
-                            <a class="app-link magnetic" href="https://apps.apple.com/us/app/tictacflo-giiker-tic-tac-toe/id6751566922" target="_blank" rel="noopener">View on App Store <span class="arrow">&rarr;</span></a>
-                        </div>
-                    </article>
-
-                    <!-- Outpost -->
-                    <article class="app-row reveal">
-                        <div class="app-shot" data-tilt>
-                            <img src="assets/apps/outpost-1.jpg" alt="Outpost app screenshot" loading="lazy">
-                        </div>
-                        <div class="app-info">
-                            <div class="app-title-row">
-                                <img class="app-icon" src="assets/apps/outpost-icon.jpg" alt="" loading="lazy">
-                                <div>
-                                    <h3>Outpost</h3>
-                                    <p class="app-sub">Local News for Europe &middot; News</p>
-                                </div>
-                            </div>
-                            <p class="app-desc">Your life abroad, simplified. Daily local news from <strong>9 European countries</strong> plus practical guides on visas, banking, housing, and healthcare — in a clean, distraction&#8209;free reader.</p>
-                            <div class="tags"><span>News Feed</span><span>Widgets</span><span>Clean Reader</span></div>
-                            <a class="app-link magnetic" href="https://apps.apple.com/us/app/outpost-local-news-for-europe/id6784128294" target="_blank" rel="noopener">View on App Store <span class="arrow">&rarr;</span></a>
-                        </div>
+                    <article class="tile app-tile reveal">
+                        <img class="app-icon" src="assets/apps/outpost-icon.jpg" alt="" loading="lazy">
+                        <h3>Outpost</h3>
+                        <p class="tile-tagline">Local News for Europe.</p>
+                        <p class="tile-desc">Daily news from 9 countries plus practical guides on visas, banking, housing, and healthcare.</p>
+                        <a href="https://apps.apple.com/us/app/outpost-local-news-for-europe/id6784128294" target="_blank" rel="noopener" class="link-more">View on App Store <span class="chevron">&rsaquo;</span></a>
+                        <div class="app-tile-media"><img src="assets/apps/outpost-1.jpg" alt="Outpost app screenshot" loading="lazy"></div>
                     </article>
                 </div>
             </div>
         </section>
 
         <!-- ============ OPEN SOURCE ============ -->
-        <section id="opensource" class="section">
+        <section id="opensource" class="section section-gray">
             <div class="container">
-                <p class="section-eyebrow reveal">github.com/ArtistSamyak</p>
-                <h2 class="section-title reveal">Open Source &amp; Experiments</h2>
+                <h2 class="section-title reveal">Open source.</h2>
+                <p class="section-sub reveal">Experiments and utilities at <a class="link-inline" href="https://github.com/ArtistSamyak" target="_blank" rel="noopener">github.com/ArtistSamyak</a></p>
 
                 <div class="repo-grid">
-                    <a href="https://github.com/ArtistSamyak/Draw" target="_blank" rel="noopener" class="card repo-card reveal">
+                    <a href="https://github.com/ArtistSamyak/Draw" target="_blank" rel="noopener" class="tile repo-tile reveal">
                         <div class="repo-head"><h4>Draw</h4><span class="stars">&#9733; 11</span></div>
                         <p>Wait-time interaction concept built with 100% programmatic UI — turning delivery wait time into play.</p>
                         <span class="lang"><i class="lang-dot swift"></i>Swift</span>
                     </a>
-                    <a href="https://github.com/ArtistSamyak/ON-AIR" target="_blank" rel="noopener" class="card repo-card reveal">
+                    <a href="https://github.com/ArtistSamyak/ON-AIR" target="_blank" rel="noopener" class="tile repo-tile reveal">
                         <div class="repo-head"><h4>ON-AIR</h4><span class="stars">&#9733; 4</span></div>
                         <p>Live audio broadcasting &amp; streaming app — real-time audio pipelines on iOS.</p>
                         <span class="lang"><i class="lang-dot swift"></i>Swift</span>
                     </a>
-                    <a href="https://github.com/ArtistSamyak/Youtube-Thumbnail-Downloader" target="_blank" rel="noopener" class="card repo-card reveal">
+                    <a href="https://github.com/ArtistSamyak/Youtube-Thumbnail-Downloader" target="_blank" rel="noopener" class="tile repo-tile reveal">
                         <div class="repo-head"><h4>YouTube Thumbnail Downloader</h4><span class="stars">&#9733; 3</span></div>
                         <p>Paste a video URL, get the thumbnail — a tiny utility for iOS &amp; Mac.</p>
                         <span class="lang"><i class="lang-dot swift"></i>Swift</span>
                     </a>
-                    <a href="https://github.com/ArtistSamyak/Colorfy" target="_blank" rel="noopener" class="card repo-card reveal">
+                    <a href="https://github.com/ArtistSamyak/Colorfy" target="_blank" rel="noopener" class="tile repo-tile reveal">
                         <div class="repo-head"><h4>Colorfy</h4><span class="stars">&#9733; 2</span></div>
                         <p>Brings black &amp; white photos to life with deep learning — CoreML colorization on device.</p>
                         <span class="lang"><i class="lang-dot ml"></i>CoreML / Jupyter</span>
                     </a>
-                    <a href="https://github.com/ArtistSamyak/Server-side-Dynamic-Fonts" target="_blank" rel="noopener" class="card repo-card reveal">
+                    <a href="https://github.com/ArtistSamyak/Server-side-Dynamic-Fonts" target="_blank" rel="noopener" class="tile repo-tile reveal">
                         <div class="repo-head"><h4>Server-side Dynamic Fonts</h4><span class="stars">&#9733; 2</span></div>
                         <p>Add or update any custom font in a live iOS app — no App Store update required.</p>
                         <span class="lang"><i class="lang-dot swift"></i>Swift</span>
                     </a>
-                    <a href="https://github.com/ArtistSamyak/QuitAll" target="_blank" rel="noopener" class="card repo-card reveal">
+                    <a href="https://github.com/ArtistSamyak/QuitAll" target="_blank" rel="noopener" class="tile repo-tile reveal">
                         <div class="repo-head"><h4>QuitAll</h4><span class="stars">macOS</span></div>
                         <p>A macOS menu-bar utility that quits every running app in one click.</p>
                         <span class="lang"><i class="lang-dot swift"></i>Swift</span>
@@ -339,12 +257,10 @@
         <!-- ============ ABOUT ============ -->
         <section id="about" class="section">
             <div class="container about-grid">
-                <div class="about-photo reveal" data-tilt>
+                <div class="about-photo reveal">
                     <img src="assets/avatar.jpg" alt="Portrait of Samyak Pawar" loading="lazy">
-                    <div class="about-photo-badge"><svg class="apple-logo" viewBox="0 0 384 512" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg> Swift Student Challenge &rsquo;21</div>
                 </div>
                 <div class="about-text">
-                    <p class="section-eyebrow reveal">About</p>
                     <h2 class="section-title reveal">Engineer. Builder.<br>App&nbsp;Store native.</h2>
                     <p class="reveal">I&rsquo;ve spent my career inside the Apple ecosystem — from winning the
                     <strong>Apple Swift Student Challenge in 2021</strong> as a student at MIT&#8209;ADT University, to
@@ -364,26 +280,25 @@
         </section>
 
         <!-- ============ SKILLS ============ -->
-        <section id="skills" class="section">
+        <section id="skills" class="section section-gray">
             <div class="container">
-                <p class="section-eyebrow reveal">Toolbox</p>
-                <h2 class="section-title reveal">Technical Expertise</h2>
+                <h2 class="section-title reveal">Technical expertise.</h2>
                 <div class="skills-grid">
-                    <div class="card skill-card reveal">
+                    <div class="tile skill-tile reveal">
                         <h3>Languages &amp; UI</h3>
-                        <div class="tags"><span>Swift (advanced)</span><span>Objective-C</span><span>C++</span><span>SwiftUI</span><span>UIKit</span><span>Combine</span><span>RxSwift</span></div>
+                        <div class="chips"><span>Swift (advanced)</span><span>Objective-C</span><span>C++</span><span>SwiftUI</span><span>UIKit</span><span>Combine</span><span>RxSwift</span></div>
                     </div>
-                    <div class="card skill-card reveal">
+                    <div class="tile skill-tile reveal">
                         <h3>Architecture &amp; Concurrency</h3>
-                        <div class="tags"><span>Clean Architecture</span><span>MVVM</span><span>VIPER</span><span>Modularisation</span><span>Swift Concurrency</span><span>GCD</span><span>Operations</span></div>
+                        <div class="chips"><span>Clean Architecture</span><span>MVVM</span><span>VIPER</span><span>Modularisation</span><span>Swift Concurrency</span><span>GCD</span><span>Operations</span></div>
                     </div>
-                    <div class="card skill-card reveal">
+                    <div class="tile skill-tile reveal">
                         <h3>Testing &amp; Release</h3>
-                        <div class="tags"><span>XCTest</span><span>Swift Testing</span><span>TDD</span><span>Snapshot Testing</span><span>A/B Testing</span><span>Fastlane</span><span>GitLab CI</span><span>App Store Connect</span></div>
+                        <div class="chips"><span>XCTest</span><span>Swift Testing</span><span>TDD</span><span>Snapshot Testing</span><span>A/B Testing</span><span>Fastlane</span><span>GitLab CI</span><span>App Store Connect</span></div>
                     </div>
-                    <div class="card skill-card reveal">
+                    <div class="tile skill-tile reveal">
                         <h3>Data &amp; Platform</h3>
-                        <div class="tags"><span>SwiftData</span><span>CoreData</span><span>Realm</span><span>ARKit</span><span>Metal</span><span>CoreML</span><span>PDFKit</span><span>Apple Foundation Models</span><span>Firebase</span></div>
+                        <div class="chips"><span>SwiftData</span><span>CoreData</span><span>Realm</span><span>ARKit</span><span>Metal</span><span>CoreML</span><span>PDFKit</span><span>Apple Foundation Models</span><span>Firebase</span></div>
                     </div>
                 </div>
             </div>
@@ -392,12 +307,11 @@
         <!-- ============ CONTACT ============ -->
         <section id="contact" class="section contact">
             <div class="container">
-                <p class="section-eyebrow reveal">Contact</p>
-                <h2 class="contact-title reveal">Let&rsquo;s build something<br><span class="accent-text">people love.</span></h2>
-                <p class="section-desc reveal">Open to senior iOS roles, interesting collaborations, and good conversations about Swift.</p>
-                <div class="hero-actions reveal">
-                    <a href="mailto:samyakpw@protonmail.com" class="btn btn-primary btn-large magnetic">samyakpw@protonmail.com</a>
-                    <a href="https://topmate.io/samyak_pawar" target="_blank" rel="noopener" class="btn btn-ghost btn-large magnetic">Book a 1:1 Call</a>
+                <h2 class="contact-title reveal">Let&rsquo;s build something<br><span class="ai-gradient">people love.</span></h2>
+                <p class="section-sub reveal">Open to senior iOS roles, interesting collaborations, and good conversations about Swift.</p>
+                <div class="contact-actions reveal">
+                    <a href="mailto:samyakpw@protonmail.com" class="btn btn-primary btn-large">Email me</a>
+                    <a href="https://topmate.io/samyak_pawar" target="_blank" rel="noopener" class="link-more">Book a 1:1 call <span class="chevron">&rsaquo;</span></a>
                 </div>
                 <div class="social-row reveal">
                     <a href="https://www.linkedin.com/in/samyak-pawar/" target="_blank" rel="noopener">LinkedIn</a>
@@ -412,13 +326,13 @@
 
     <footer class="footer">
         <div class="container footer-inner">
-            <p>&copy; 2026 Samyak Pawar &middot; Bengaluru, India</p>
-            <p class="footer-note">Designed &amp; built from scratch &middot; motion inspired by <a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener">HyperFrames</a> + GSAP</p>
+            <p>Copyright &copy; 2026 Samyak Pawar. All rights reserved.</p>
+            <p>Bengaluru, India &middot; <a href="mailto:samyakpw@protonmail.com">samyakpw@protonmail.com</a></p>
         </div>
     </footer>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="js/vendor/gsap.min.js"></script>
+    <script src="js/vendor/ScrollTrigger.min.js"></script>
     <script src="js/main.js"></script>
 </body>
 </html>

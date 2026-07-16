@@ -1,7 +1,7 @@
 /* ============================================================
    Samyak Pawar — Portfolio motion layer
-   GSAP + ScrollTrigger. Kinetic typography, staggered reveals,
-   scrubbed timelines — HyperFrames-style motion design.
+   GSAP + ScrollTrigger. Restrained, Apple-style motion:
+   soft fades, gentle rises, precise easing.
    ============================================================ */
 
 (function () {
@@ -9,13 +9,14 @@
 
     var prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var hasGsap = typeof gsap !== "undefined";
+    var EASE = "power2.out";
 
-    /* ---------- navbar ---------- */
-    var navbar = document.querySelector(".navbar");
+    /* ---------- global nav ---------- */
+    var navbar = document.querySelector(".globalnav");
     var toggle = document.querySelector(".nav-toggle");
 
     window.addEventListener("scroll", function () {
-        navbar.classList.toggle("is-scrolled", window.scrollY > 24);
+        navbar.classList.toggle("is-scrolled", window.scrollY > 12);
     }, { passive: true });
 
     if (toggle) {
@@ -23,7 +24,7 @@
             var open = navbar.classList.toggle("menu-open");
             toggle.setAttribute("aria-expanded", open ? "true" : "false");
         });
-        document.querySelectorAll(".nav-links a").forEach(function (link) {
+        document.querySelectorAll(".globalnav-links a").forEach(function (link) {
             link.addEventListener("click", function () {
                 navbar.classList.remove("menu-open");
                 toggle.setAttribute("aria-expanded", "false");
@@ -36,27 +37,27 @@
         var words = document.querySelectorAll(".rotator-word");
         if (!words.length || prefersReduced) return;
         var box = document.querySelector(".rotator");
+        var i = 0;
         var fit = function (word) { box.style.width = Math.ceil(word.getBoundingClientRect().width) + 4 + "px"; };
         fit(words[0]);
         window.addEventListener("resize", function () { fit(words[i]); });
-        var i = 0;
         setInterval(function () {
             var current = words[i];
             i = (i + 1) % words.length;
             var next = words[i];
             fit(next);
             if (hasGsap) {
-                gsap.to(current, { yPercent: -110, opacity: 0, duration: 0.5, ease: "power3.in", onComplete: function () {
-                    gsap.set(current, { yPercent: 110 });
+                gsap.to(current, { opacity: 0, y: -6, duration: 0.4, ease: "power2.in", onComplete: function () {
+                    gsap.set(current, { y: 0 });
                     current.classList.remove("is-active");
                 }});
                 next.classList.add("is-active");
-                gsap.fromTo(next, { yPercent: 110, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 0.6, ease: "power3.out", delay: 0.15 });
+                gsap.fromTo(next, { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.55, ease: EASE, delay: 0.3 });
             } else {
                 current.classList.remove("is-active");
                 next.classList.add("is-active");
             }
-        }, 2600);
+        }, 2800);
     })();
 
     if (!hasGsap || prefersReduced) {
@@ -65,60 +66,33 @@
             el.style.opacity = 1;
             el.style.transform = "none";
         });
+        document.querySelectorAll(".counter").forEach(function (el) {
+            el.textContent = el.dataset.target;
+        });
         return;
     }
 
     gsap.registerPlugin(ScrollTrigger);
 
-    /* ---------- hero: kinetic char split ---------- */
-    document.querySelectorAll(".hero-title .split-line").forEach(function (line) {
-        var text = line.textContent;
-        line.textContent = "";
-        text.split("").forEach(function (ch) {
-            var span = document.createElement("span");
-            span.className = "char";
-            span.textContent = ch === " " ? " " : ch;
-            line.appendChild(span);
-        });
-    });
+    /* ---------- hero intro: soft staged rise ---------- */
+    gsap.timeline({ defaults: { ease: EASE, duration: 0.9 } })
+        .from('[data-hero="eyebrow"]', { y: 20, opacity: 0 }, 0.15)
+        .from('[data-hero="title"]', { y: 26, opacity: 0 }, 0.3)
+        .from('[data-hero="sub"]', { y: 24, opacity: 0 }, 0.5)
+        .from('[data-hero="links"]', { y: 20, opacity: 0 }, 0.68)
+        .from('[data-hero="note"]', { opacity: 0, duration: 1.1 }, 0.85);
 
-    var intro = gsap.timeline({ defaults: { ease: "power4.out" } });
-    intro
-        .from('[data-hero="badge"]', { y: 24, opacity: 0, duration: 0.8 }, 0.1)
-        .from(".hero-title .char", {
-            yPercent: 120,
-            rotate: 6,
-            duration: 1.1,
-            stagger: { each: 0.035, from: "start" }
-        }, 0.25)
-        .from('[data-hero="role"]', { y: 30, opacity: 0, duration: 0.9 }, 0.85)
-        .from('[data-hero="desc"]', { y: 30, opacity: 0, duration: 0.9 }, 1.0)
-        .from('[data-hero="actions"]', { y: 26, opacity: 0, duration: 0.8 }, 1.15)
-        .from('[data-hero="meta"], [data-hero="cue"]', { opacity: 0, duration: 1.0 }, 1.4);
-
-    /* ---------- scroll progress bar ---------- */
-    gsap.to(".progress-bar", {
-        scaleX: 1,
-        ease: "none",
-        scrollTrigger: { start: 0, end: "max", scrub: 0.3 }
-    });
-
-    /* ---------- parallax orbs ---------- */
-    gsap.to(".orb-1", { yPercent: 34, ease: "none", scrollTrigger: { start: 0, end: "max", scrub: 1.2 } });
-    gsap.to(".orb-2", { yPercent: -28, ease: "none", scrollTrigger: { start: 0, end: "max", scrub: 1.2 } });
-    gsap.to(".orb-3", { yPercent: -18, ease: "none", scrollTrigger: { start: 0, end: "max", scrub: 1.2 } });
-
-    /* ---------- generic reveals ---------- */
+    /* ---------- scroll reveals ---------- */
     ScrollTrigger.batch(".reveal", {
-        start: "top 88%",
+        start: "top 90%",
         once: true,
         onEnter: function (batch) {
             gsap.to(batch, {
                 opacity: 1,
                 y: 0,
-                duration: 1.0,
-                ease: "power4.out",
-                stagger: 0.12,
+                duration: 0.9,
+                ease: EASE,
+                stagger: 0.1,
                 overwrite: true
             });
         }
@@ -130,61 +104,19 @@
         var obj = { val: 0 };
         gsap.to(obj, {
             val: target,
-            duration: 1.8,
+            duration: 1.6,
             ease: "power2.out",
-            scrollTrigger: { trigger: el, start: "top 90%", once: true },
+            scrollTrigger: { trigger: el, start: "top 92%", once: true },
             onUpdate: function () { el.textContent = Math.round(obj.val); }
         });
     });
 
-    /* ---------- timeline line draw ---------- */
-    var tl = document.querySelector(".timeline-line");
-    if (tl) {
-        gsap.to(tl, {
-            "--line-progress": 1,
+    /* ---------- app tile media: gentle parallax rise ---------- */
+    document.querySelectorAll(".app-tile-media, .tile-featured-media").forEach(function (media) {
+        gsap.from(media, {
+            y: 48,
             ease: "none",
-            scrollTrigger: {
-                trigger: ".timeline",
-                start: "top 75%",
-                end: "bottom 55%",
-                scrub: 0.6
-            }
-        });
-    }
-
-    /* ---------- app screenshots: parallax drift ---------- */
-    document.querySelectorAll(".app-shot").forEach(function (shot) {
-        gsap.fromTo(shot, { y: 56 }, {
-            y: -56,
-            ease: "none",
-            scrollTrigger: { trigger: shot, start: "top bottom", end: "bottom top", scrub: 0.8 }
+            scrollTrigger: { trigger: media, start: "top bottom", end: "top 45%", scrub: 0.6 }
         });
     });
-
-    /* ---------- pointer tilt (fine pointers only) ---------- */
-    if (window.matchMedia("(pointer: fine)").matches) {
-        document.querySelectorAll("[data-tilt]").forEach(function (el) {
-            var qx = gsap.quickTo(el, "rotationY", { duration: 0.5, ease: "power3.out" });
-            var qy = gsap.quickTo(el, "rotationX", { duration: 0.5, ease: "power3.out" });
-            gsap.set(el, { transformPerspective: 900 });
-            el.addEventListener("mousemove", function (e) {
-                var r = el.getBoundingClientRect();
-                qx(((e.clientX - r.left) / r.width - 0.5) * 10);
-                qy(-((e.clientY - r.top) / r.height - 0.5) * 10);
-            });
-            el.addEventListener("mouseleave", function () { qx(0); qy(0); });
-        });
-
-        /* ---------- magnetic buttons ---------- */
-        document.querySelectorAll(".magnetic").forEach(function (el) {
-            var qx = gsap.quickTo(el, "x", { duration: 0.4, ease: "power3.out" });
-            var qy = gsap.quickTo(el, "y", { duration: 0.4, ease: "power3.out" });
-            el.addEventListener("mousemove", function (e) {
-                var r = el.getBoundingClientRect();
-                qx((e.clientX - r.left - r.width / 2) * 0.25);
-                qy((e.clientY - r.top - r.height / 2) * 0.25);
-            });
-            el.addEventListener("mouseleave", function () { qx(0); qy(0); });
-        });
-    }
 })();
